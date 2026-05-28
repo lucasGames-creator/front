@@ -1,0 +1,30 @@
+body {background-color:#def2f9;}
+
+header {
+    background: linear-gradient(63deg, rgb(0, 19, 32) 0%, rgb(0, 29, 70) 50%, rgb(1, 43, 105) 100%);
+    text-align: center;
+    padding: 20px;
+    color: #ffff
+}
+
+nav a {
+    color: #ffff;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 100px;
+}
+
+p {
+    text-align: center;
+}
+h2 ,h3{
+    text-align: center;
+}
+form{
+    text-align: center;
+}
+
+textarea,input{
+    border-radius: 10px;
+}
